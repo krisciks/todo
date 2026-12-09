@@ -6,4 +6,5 @@
   <p>{{ $diary->body }}</p>
   <p>{{ $diary->date }}</p>
   <a href="/diaries/{{ $diary->id }}/edit">Rediģēt</a>
+  <a href="/diaries/create" class="btn">+ Jauns ieraksts</a>
 </x-layout>

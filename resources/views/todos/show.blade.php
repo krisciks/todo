@@ -3,7 +3,7 @@
     {{ $todo->content }}
   </x-slot:title>
   <h1>{{ $todo->content }}</h1>
-    <p>Izpildīts: {{ $todo->completed ? "Jā" : "Nē" }}</p>
-    <a href="/todos/{{ $todo->id }}/edit">Rediģēt</a>
+  <p>Izpildīts: {{ $todo->completed ? "Jā" : "Nē" }}</p>
+  <a href="/todos/{{ $todo->id }}/edit">Rediģēt</a>
+  <a href="/todos/create" class="btn">+ Jauns uzdevums</a>
 </x-layout>
-

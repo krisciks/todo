@@ -37,3 +37,16 @@ li {
     margin-bottom: 10px;
 }
  
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    margin: 8px 8px 8px 0;
+    background-color: #2d6cdf;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background-color: #1f52b3;
+}
