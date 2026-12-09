@@ -1,10 +1,13 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+<<<<<<< HEAD
 use App\Http\Controllers\ToDoController;
 use App\Http\Controllers\DiaryController;
 
 
+=======
+>>>>>>> c86e6a63480e67ac9f92f927abeef470fd48f73a
 
 Route::get('/', function () {
     return view('welcome');
@@ -14,6 +17,7 @@ Route::get('/why', function () {
     return view('why');
 });
 
+<<<<<<< HEAD
 Route::get('/Diary', function () {
     return view('diary');
 });
@@ -39,3 +43,9 @@ Route::put('/diaries/{diary}', [DiaryController::class, 'update']);
 
 
 
+=======
+
+Route::get('/boss', function () {
+    return view('boss');
+});
+>>>>>>> c86e6a63480e67ac9f92f927abeef470fd48f73a
