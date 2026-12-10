@@ -5,12 +5,7 @@
 .env.production
 .phpactor.json
 .phpunit.result.cache
-<<<<<<< HEAD
 /.fleet
-=======
-/.codex
-/.cursor/
->>>>>>> c86e6a63480e67ac9f92f927abeef470fd48f73a
 /.idea
 /.nova
 /.phpunit.cache
@@ -19,20 +14,11 @@
 /auth.json
 /node_modules
 /public/build
-<<<<<<< HEAD
-=======
-/public/fonts-manifest.dev.json
->>>>>>> c86e6a63480e67ac9f92f927abeef470fd48f73a
 /public/hot
 /public/storage
 /storage/*.key
 /storage/pail
-<<<<<<< HEAD
 /vendor 
-=======
-/vendor
-_ide_helper.php
->>>>>>> c86e6a63480e67ac9f92f927abeef470fd48f73a
 Homestead.json
 Homestead.yaml
 Thumbs.db

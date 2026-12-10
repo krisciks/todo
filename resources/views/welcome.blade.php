@@ -1,20 +1,14 @@
-<<<<<<< HEAD
 <x-layout>
-    <h1>Sveiks, Laravel!</h1>
-    <a href="/todos/create" class="btn">+ Jauns uzdevums</a>
-    <a href="/diaries/create" class="btn">+ Jauns dienasgrāmatas ieraksts</a>
+    <x-slot:title>Uzdevumi un dienasgrāmata</x-slot:title>
+
+    <h1>Uzdevumi un dienasgrāmata</h1>
+
+    <p>
+        Šajā vietnē vari pierakstīt savus veicamos uzdevumus, atzīmēt tos kā izpildītus
+        un rakstīt dienasgrāmatas ierakstus. Lai redzētu un veidotu uzdevumus
+        un ierakstus, vispirms jāpierakstās vai jāreģistrējas.
+    </p>
+
+    <a href="/login" class="btn">Pierakstīties</a>
+    <a href="/register" class="btn">Reģistrēties</a>
 </x-layout>
-=======
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Document</title>
-</head>
-<body>
-    <h1>Sveiks, Laravel!</h1>
-</body>
-</html>
->>>>>>> c86e6a63480e67ac9f92f927abeef470fd48f73a

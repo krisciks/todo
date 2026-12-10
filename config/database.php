@@ -60,11 +60,7 @@ return [
             'strict' => true,
             'engine' => null,
             'options' => extension_loaded('pdo_mysql') ? array_filter([
-<<<<<<< HEAD
                 (PHP_VERSION_ID >= 80500 ? Mysql::ATTR_SSL_CA : PDO::MYSQL_ATTR_SSL_CA) => env('MYSQL_ATTR_SSL_CA'),
-=======
-                Mysql::ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
->>>>>>> c86e6a63480e67ac9f92f927abeef470fd48f73a
             ]) : [],
         ],
 
@@ -84,11 +80,7 @@ return [
             'strict' => true,
             'engine' => null,
             'options' => extension_loaded('pdo_mysql') ? array_filter([
-<<<<<<< HEAD
                 (PHP_VERSION_ID >= 80500 ? Mysql::ATTR_SSL_CA : PDO::MYSQL_ATTR_SSL_CA) => env('MYSQL_ATTR_SSL_CA'),
-=======
-                Mysql::ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
->>>>>>> c86e6a63480e67ac9f92f927abeef470fd48f73a
             ]) : [],
         ],
 
